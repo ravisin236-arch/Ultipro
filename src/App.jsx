@@ -32,29 +32,6 @@ function App() {
     });
   };
 
-  const utiFacts = [
-    {
-      number: "50%",
-      description: "of women experience a UTI",
-      detail: "UTIs are one of the most common infections affecting women worldwide"
-    },
-    {
-      number: "30%",
-      description: "experience recurrent UTIs",
-      detail: "Many women face multiple UTIs, requiring preventative strategies"
-    },
-    {
-      number: "5x",
-      description: "shorter urethra in women",
-      detail: "Anatomical differences make women more susceptible to UTIs"
-    },
-    {
-      number: "24-48h",
-      description: "symptom relief timeframe",
-      detail: "Early intervention can lead to faster symptom management"
-    }
-  ];
-
   const keyFeatures = [
     {
       title: "Clinically proven medical device",
@@ -181,7 +158,7 @@ function App() {
       icon: <Facebook className="w-6 h-6" />,
       title: "QUICK TIPS",
       description: "Prevention Strategies: Stay hydrated and use clinically-proven Utipro Plus AF.",
-      image: "/images/facebook1.jpg",
+      image: "/images/tiktok1.jpg",
       color: "from-blue-50 to-blue-100"
     },
     {
@@ -197,31 +174,8 @@ function App() {
       icon: <Play className="w-6 h-6" />,
       title: "Let's Talk About UTIs",
       description: "1 in 2 women will experience UTIs. It's time to normalize the conversation.",
-      image: "/images/tiktok1.jpg",
-      color: "from-gray-900 to-black text-white"
-    }
-  ];
-
-  const tiktokPosts = [
-    {
-      title: "Daily Prevention Tips",
-      description: "Quick 15-second videos showing easy UTI prevention habits",
-      engagement: "High engagement from students and young adults"
-    },
-    {
-      title: "Myth vs Fact Series",
-      description: "Debunking common UTI misconceptions in an entertaining format",
-      engagement: "Educational content that drives shares and saves"
-    },
-    {
-      title: "User Testimonials",
-      description: "Real stories from young women about their UTI journey",
-      engagement: "Builds trust and relatability with target audience"
-    },
-    {
-      title: "Challenge Content",
-      description: "#UTIPreventionChallenge encouraging healthy habits",
-      engagement: "Viral potential with dance and lifestyle trends"
+      image: "/images/facebook1.jpg",
+      color: "from-purple-50 to-purple-100"
     }
   ];
 
@@ -324,87 +278,105 @@ function App() {
         </div>
       </section>
 
-      {/* UTI Facts & Prevention Section */}
-      <section id="infographic" className="py-20 bg-gray-50">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-16">
-            <h2 className="text-4xl font-bold text-gray-900 mb-4">Utipro Plus Campaign</h2>
-            <h3 className="text-3xl font-bold text-blue-600 mb-4">UTI Facts & Prevention</h3>
-            <p className="text-lg text-gray-600 mb-8">Everything you need to know about UTI prevention</p>
+     {/* UTI Facts & Prevention Section - EXACT MATCH TO REFERENCE */}
+     <section id="infographic" className="py-16 bg-white">
+       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
 
-            {/* Navigation Links */}
-            <div className="flex flex-wrap justify-center gap-6 mb-12">
-              <button
-                onClick={() => scrollToSection('overview')}
-                className="text-blue-600 font-semibold hover:text-blue-700 text-sm"
-              >
-                Campaign Overview
-              </button>
-              <button
-                onClick={() => scrollToSection('rationale')}
-                className="text-blue-600 font-semibold hover:text-blue-700 text-sm"
-              >
-                Campaign Rationale
-              </button>
-              <button
-                onClick={() => scrollToSection('infographic')}
-                className="text-blue-600 font-semibold hover:text-blue-700 text-sm"
-              >
-                Infographic
-              </button>
-              <button
-                onClick={() => scrollToSection('video')}
-                className="text-blue-600 font-semibold hover:text-blue-700 text-sm"
-              >
-                Video
-              </button>
-              <button
-                onClick={() => scrollToSection('social')}
-                className="text-blue-600 font-semibold hover:text-blue-700 text-sm"
-              >
-                Social Media
-              </button>
-            </div>
-            {/* Download & Share Buttons */}
-            <div className="flex flex-col sm:flex-row gap-4 justify-center mb-16">
-              <button className="inline-flex items-center px-6 py-3 bg-blue-600 text-white font-semibold rounded-lg hover:bg-blue-700 transition-colors">
-                <Download className="w-5 h-5 mr-2" />
-                Download
-              </button>
-              <button className="inline-flex items-center px-6 py-3 bg-white text-blue-600 font-semibold rounded-lg border-2 border-blue-600 hover:bg-blue-50 transition-colors">
-                Share
-              </button>
-            </div>
+         {/* Main Campaign Header with Green Background */}
+         <div className="bg-green-50 rounded-lg p-8 mb-8">
+           <h1 className="text-3xl font-bold text-gray-900 mb-6 text-center">Utipro Plus Campaign</h1>
 
-            {/* Divider */}
-            <div className="border-t border-gray-300 pt-12">
-              <h2 className="text-4xl font-bold text-gray-900 mb-6">Understanding UTIs</h2>
-              <p className="text-xl text-gray-600 mb-12">Clinically-proven prevention with Utipro Plus AF</p>
-            </div>
-          </div>
+           {/* UTI Symptoms List */}
+           <div className="text-left">
+             <ul className="list-disc list-inside text-gray-700 space-y-2 mb-6">
+             </ul>
 
-          {/* UTI Facts Grid */}
-          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8 mb-20">
-            {utiFacts.map((fact, index) => (
-              <div key={index} className="text-center p-8 bg-white rounded-2xl shadow-sm hover:shadow-md transition-shadow">
-                <div className="text-4xl font-bold text-blue-600 mb-3">{fact.number}</div>
-                <p className="font-semibold text-gray-900 mb-3 text-lg">{fact.description}</p>
-                <p className="text-gray-600 text-sm leading-relaxed">{fact.detail}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
+             {/* Navigation Links */}
+             <div className="flex flex-wrap justify-center gap-4">
+               <span className="text-blue-600 font-semibold">Campaign Overview</span>
+               <span className="text-blue-600 font-semibold">Campaign Rationale</span>
+               <span className="text-blue-600 font-semibold">Infographic</span>
+               <span className="text-blue-600 font-semibold">Video</span>
+               <span className="text-blue-600 font-semibold">Social Media</span>
+             </div>
+           </div>
+         </div>
+
+         {/* Common UTI Symptoms Section  */}
+         <div className="mb-8">
+           <h2 className="text-2xl font-bold text-gray-900 mb-4 text-center">Common UTI Symptoms</h2>
+           <div className="bg-green-50 rounded-lg p-8">
+             <ul className="list-disc list-inside text-gray-700 space-y-2 text-left">
+               <li>Frequent urge to urinate</li>
+               <li>Pelvic or lower back pain</li>
+               <li>Burning during urination</li>
+                              <li>Cloudy or strong-smelling urine</li>
+             </ul>
+           </div>
+         </div>
+
+         {/* Why Choose Utipro Plus AF Section with Green Background */}
+         <div className="bg-green-50 rounded-lg p-8 mb-8">
+           <h3 className="text-xl font-bold text-blue-600 mb-6 text-center">Why Choose Utipro Plus AF?</h3>
+           <ol className="list-decimal list-inside text-gray-700 space-y-3 max-w-2xl mx-auto">
+             <li className="pl-2">Clinically-proven medical device for UTI control and prevention</li>
+             <li className="pl-2">Backed by clinical trials and regulated as a medical device</li>
+             <li className="pl-2">Available over-the-counter at pharmacies and online</li>
+             <li className="pl-2">Evidence-based alternative to food supplements</li>
+           </ol>
+         </div>
+
+         {/* Prevention Tips Section with Green Background */}
+         <div className="bg-green-50 rounded-lg p-8">
+           <h3 className="text-xl font-bold text-blue-600 mb-8 text-center">Prevention Tips</h3>
+
+           {/* Table Layout */}
+           <div className="grid grid-cols-1 md:grid-cols-3 gap-4 mb-8">
+             {/* Stay Hydrated */}
+             <div className="text-center p-6 bg-white border border-gray-200 rounded-lg">
+                 <div className="text-3xl mb-3">💧</div>
+               <h4 className="font-bold text-gray-900 mb-3">Stay Hydrated</h4>
+               <p className="text-sm text-gray-600">Drink plenty of water daily</p>
+             </div>
+
+             {/* Practice Hygiene */}
+             <div className="text-center p-6 bg-white border border-gray-200 rounded-lg">
+                 <div className="text-3xl mb-3">🚿</div>
+               <h4 className="font-bold text-gray-900 mb-3">Practice Hygiene</h4>
+               <p className="text-sm text-gray-600">Proper bathroom habits</p>
+             </div>
+
+             {/* Use Utipro Plus */}
+             <div className="text-center p-6 bg-white border border-gray-200 rounded-lg">
+                 <div className="text-3xl mb-3">💊</div>
+               <h4 className="font-bold text-gray-900 mb-3">Use Utipro Plus</h4>
+               <p className="text-sm text-gray-600">Proactive prevention</p>
+             </div>
+           </div>
+
+           {/* Action Buttons */}
+           <div className="flex justify-center space-x-4">
+             <button className="inline-flex items-center px-6 py-3 bg-blue-600 text-white font-semibold rounded-lg hover:bg-blue-700 transition-colors">
+               <Download className="w-5 h-5 mr-2" />
+               Download
+             </button>
+             <button className="inline-flex items-center px-6 py-3 bg-white text-blue-600 font-semibold rounded-lg border-2 border-blue-600 hover:bg-blue-50 transition-colors">
+               Share
+             </button>
+           </div>
+         </div>
+       </div>
+     </section>
 
       {/* Benefits Section */}
-      <section className="py-16 bg-white">
+      <section className="py-12 bg-gray-50">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-          <h2 className="text-3xl font-bold text-gray-900 mb-12 text-center">Benefits</h2>
-          <div className="grid md:grid-cols-3 gap-8">
+          <h2 className="text-2xl font-bold text-gray-900 mb-8 text-center">Benefits</h2>
+          <div className="grid md:grid-cols-3 gap-6">
             {benefits.map((benefit, index) => (
-              <div key={index} className="text-center p-6">
-                <h3 className="text-xl font-bold text-blue-600 mb-3">{benefit.title}</h3>
-                <p className="text-gray-600 leading-relaxed">{benefit.description}</p>
+              <div key={index} className="text-center p-4">
+                <h3 className="text-lg font-bold text-blue-600 mb-2">{benefit.title}</h3>
+                <p className="text-gray-600 text-sm">{benefit.description}</p>
               </div>
             ))}
           </div>
